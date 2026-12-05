@@ -8,4 +8,4 @@
 - リアルタイムの避難情報はこのアプリでは扱わず、市の公式ページへ案内します。
 - 翻訳はネイティブチェック前の試作です。
 
-姉妹アプリ：[がっこうのことば図鑑](https://github.comhttps://kotoba.alecoute.jp/)
+姉妹アプリ：[がっこうのことば図鑑](https://kotoba.alecoute.jp/)
