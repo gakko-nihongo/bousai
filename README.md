@@ -16,3 +16,4 @@
 
 - みやき町版: https://bousai.alecoute.jp/miyaki/
 - 吉野ヶ里町版: https://bousai.alecoute.jp/yoshinogari/
+- 基山町版: https://bousai.alecoute.jp/kiyama/
